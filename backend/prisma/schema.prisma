@@ -1,0 +1,71 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// All supported application roles
+enum Role {
+  ADMIN
+  USER
+  OWNER
+}
+
+// Users table
+model User {
+  id       Int    @id @default(autoincrement())
+  name     String @db.VarChar(60)
+  email    String @unique
+  password String
+  address  String @db.VarChar(400)
+  role     Role   @default(USER)
+
+  ratings Rating[]
+  stores  Store[]  @relation("StoreOwner")
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([name])
+  @@index([role])
+}
+
+// Stores table
+model Store {
+  id      Int    @id @default(autoincrement())
+  name    String @db.VarChar(60)
+  email   String @unique
+  address String @db.VarChar(400)
+
+  ownerId Int?
+  owner   User? @relation("StoreOwner", fields: [ownerId], references: [id], onDelete: SetNull)
+
+  ratings Rating[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([name])
+}
+
+// Ratings table
+model Rating {
+  id     Int @id @default(autoincrement())
+  rating Int
+
+  userId  Int
+  storeId Int
+
+  user  User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  store Store @relation(fields: [storeId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // One rating per user per store
+  @@unique([userId, storeId])
+  @@index([storeId])
+}
