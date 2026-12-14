@@ -1,0 +1,183 @@
+.user-page {
+  padding: 34px;
+  color: #192344;
+}
+
+.user-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.user-eyebrow {
+  color: #5965e8;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.user-heading h1 {
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.user-heading p,
+.user-stat-card p,
+.user-section-heading p,
+.user-rated-card p {
+  color: #8792ae;
+}
+
+.user-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 20px;
+  background: #555fda;
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.user-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-bottom: 30px;
+}
+
+.user-stat-card,
+.user-section,
+.user-rated-card {
+  background: white;
+  border: 1px solid #e1e6f0;
+  border-radius: 17px;
+}
+
+.user-stat-card {
+  padding: 28px;
+}
+
+.user-stat-icon,
+.user-rated-icon {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  margin-bottom: 22px;
+  color: #5965e8;
+  background: #eef0ff;
+}
+
+.user-stat-icon.green {
+  color: #079d68;
+  background: #e8f8f0;
+}
+
+.user-stat-icon.orange {
+  color: #dc8a13;
+  background: #fff3e2;
+}
+
+.user-stat-card span {
+  color: #8792ae;
+}
+
+.user-stat-card h2 {
+  font-size: 34px;
+  margin: 15px 0;
+}
+
+.user-stat-card h2 small {
+  font-size: 15px;
+  color: #8792ae;
+}
+
+.user-section {
+  padding: 28px;
+}
+
+.user-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.user-section-heading h2 {
+  margin: 0 0 8px;
+}
+
+.user-section-heading a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #555fda;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.user-rated-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.user-rated-card {
+  padding: 23px;
+}
+
+.user-rated-card h3 {
+  margin: 10px 0;
+}
+
+.user-rated-score {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #d88a13;
+  font-weight: 600;
+  margin-top: 18px;
+}
+
+.user-empty {
+  text-align: center;
+  padding: 55px 20px;
+  color: #8792ae;
+}
+
+.user-empty h3 {
+  color: #192344;
+}
+
+.user-empty .user-primary-btn {
+  margin-top: 15px;
+}
+
+.user-error {
+  padding: 14px;
+  color: #c62828;
+  background: #fff0f0;
+  border-radius: 10px;
+}
+
+@media (max-width: 850px) {
+  .user-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .user-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .user-page {
+    padding: 20px;
+  }
+}

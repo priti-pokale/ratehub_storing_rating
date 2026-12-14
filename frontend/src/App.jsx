@@ -19,6 +19,8 @@ import OwnerDashboard from "./pages/owner/OwnerDashboard";
 import StoreList from "./pages/user/StoreList";
 import Users from "./pages/admin/Users";
 import Stores from "./pages/admin/Stores";
+import OwnerRatings from "./pages/owner/OwnerRatings";
+import MyRatings from "./pages/user/MyRatings";
 
 function App() {
   return (
@@ -36,16 +38,18 @@ function App() {
             </Route>
           </Route>
 
-          <Route element={<ProtectedRoute allowedRoles={["USER"]} />}>
+         <Route element={<ProtectedRoute allowedRoles={["USER"]} />}>
             <Route element={<DashboardLayout />}>
-              <Route path="/user" element={<UserDashboard />} />
-              <Route path="/user/stores" element={<StoreList />} />
+                <Route path="/user" element={<UserDashboard />} />
+                <Route path="/user/stores" element={<StoreList />} />
+                <Route path="/user/ratings" element={<MyRatings />} />
             </Route>
-          </Route>
+            </Route>
 
           <Route element={<ProtectedRoute allowedRoles={["OWNER"]} />}>
             <Route element={<DashboardLayout />}>
               <Route path="/owner" element={<OwnerDashboard />} />
+              <Route path="/owner/ratings" element={<OwnerRatings />} />
             </Route>
           </Route>
 
