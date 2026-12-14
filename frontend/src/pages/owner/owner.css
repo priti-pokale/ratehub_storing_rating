@@ -1,0 +1,264 @@
+
+.owner-page {
+  padding: 34px;
+  color: #202b4d;
+}
+
+.owner-heading, .owner-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.owner-eyebrow {
+  color: #5965df;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.owner-heading h1 {
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.owner-heading p, .owner-section-heading p {
+  color: #8790aa;
+  margin: 0;
+}
+
+.owner-refresh {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 18px;
+  border: 1px solid #e1e5f0;
+  background: white;
+  color: #515edb;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.owner-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.owner-stat-card, .owner-store-card, .owner-section {
+  background: white;
+  border: 1px solid #e5e8f1;
+  border-radius: 16px;
+}
+
+.owner-stat-card {
+  padding: 25px;
+}
+
+.owner-stat-icon, .owner-store-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 13px;
+  margin-bottom: 20px;
+}
+
+.owner-stat-icon.purple {
+  color: #5965df;
+  background: #eff0ff;
+}
+
+.owner-stat-icon.green {
+  color: #16a36a;
+  background: #e9f8f0;
+}
+
+.owner-stat-icon.orange {
+  color: #db921d;
+  background: #fff4e3;
+}
+
+.owner-stat-card span {
+  color: #8790aa;
+  font-size: 14px;
+}
+
+.owner-stat-card h2 {
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.owner-stat-card h2 small {
+  font-size: 15px;
+  color: #8790aa;
+}
+
+.owner-stat-card p {
+  color: #929bb1;
+  font-size: 13px;
+}
+
+.owner-section {
+  padding: 25px;
+}
+
+.owner-section-heading h2 {
+  margin: 0 0 8px;
+}
+
+.owner-section-heading span {
+  color: #8790aa;
+  font-size: 13px;
+}
+
+.owner-store-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.owner-store-card {
+  padding: 22px;
+}
+
+.owner-store-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.owner-store-icon {
+  color: #5965df;
+  background: #eff0ff;
+  margin: 0;
+}
+
+.owner-rating {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  color: #ca8c20;
+  background: #fff5e5;
+  border-radius: 20px;
+  padding: 7px 10px;
+}
+
+.owner-store-card h3 {
+  margin: 22px 0 8px;
+  font-size: 17px;
+}
+
+.owner-store-card p {
+  color: #8790aa;
+  font-size: 13px;
+  min-height: 36px;
+}
+
+.owner-store-bottom {
+  border-top: 1px solid #edf0f5;
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  color: #8790aa;
+  font-size: 13px;
+}
+
+.owner-store-bottom strong {
+  color: #202b4d;
+}
+
+.owner-empty {
+  padding: 35px;
+  text-align: center;
+  color: #8790aa;
+}
+
+.owner-error {
+  color: #d63e4c;
+}
+
+@media (max-width: 800px) {
+  .owner-stats {
+    grid-template-columns: 1fr;
+  }
+  .owner-page {
+    padding: 20px;
+  }
+}
+
+
+.owner-rating-toolbar {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.owner-search {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  border: 1px solid #e3e7f0;
+  border-radius: 11px;
+  padding: 0 15px;
+  color: #929bb1;
+}
+
+.owner-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 15px 0;
+  font: inherit;
+}
+
+.owner-rating-toolbar select {
+  background: white;
+  border: 1px solid #e3e7f0;
+  border-radius: 11px;
+  padding: 0 15px;
+  color: #202b4d;
+}
+
+.owner-rating-table-wrap {
+  overflow-x: auto;
+}
+
+.owner-rating-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.owner-rating-table th {
+  background: #f8f9fd;
+  color: #8790aa;
+  font-size: 12px;
+  padding: 17px;
+}
+
+.owner-rating-table td {
+  padding: 18px 17px;
+  border-top: 1px solid #edf0f5;
+  color: #65708d;
+  font-size: 13px;
+}
+
+.owner-rating-table td strong {
+  color: #202b4d;
+}
+
+@media (max-width: 650px) {
+  .owner-rating-toolbar {
+    flex-direction: column;
+  }
+
+  .owner-rating-toolbar select {
+    padding: 14px;
+  }
+}
